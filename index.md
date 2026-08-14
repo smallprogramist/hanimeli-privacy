@@ -4,7 +4,7 @@
 
 ## 🇹🇷 TÜRKÇE
 
-**Son güncelleme:** [TARİH]
+**Son güncelleme:** [17.08.2026]
 
 Bu gizlilik politikası, **Hanımeli** mobil uygulamasının ("Uygulama") kişisel verilerinizi nasıl işlediğini açıklar. Uygulamayı kullanarak bu politikada açıklanan uygulamaları kabul etmiş olursunuz.
 
@@ -12,8 +12,8 @@ Bu gizlilik politikası, **Hanımeli** mobil uygulamasının ("Uygulama") kişis
 
 Uygulama, bireysel bir geliştirici tarafından sunulmaktadır:
 
-- **Ad:** [AD SOYAD]
-- **İletişim:** [E-POSTA]
+- **Ad:** [Mehmet Gelen]
+- **İletişim:** [destek.app3@gmail.com]
 
 Gizlilikle ilgili her türlü soru, talep veya endişeniz için yukarıdaki e-posta adresinden bize ulaşabilirsiniz.
 
@@ -76,14 +76,14 @@ Bu gizlilik politikası zaman zaman güncellenebilir. Önemli değişikliklerde 
 
 ### 9. İletişim
 
-Sorularınız için: **[E-POSTA]**
+Sorularınız için: **[destek.app3@gmail.com]**
 
 ---
 ---
 
 ## 🇬🇧 ENGLISH
 
-**Last updated:** [DATE]
+**Last updated:** [17.08.2026]
 
 This privacy policy explains how the **Hanımeli** mobile application (the "App") handles your personal data. By using the App, you agree to the practices described in this policy.
 
@@ -91,8 +91,8 @@ This privacy policy explains how the **Hanımeli** mobile application (the "App"
 
 The App is offered by an individual developer:
 
-- **Name:** [FULL NAME]
-- **Contact:** [EMAIL]
+- **Name:** [Mehmet Gelen]
+- **Contact:** [destek.app3@gmail.com]
 
 For any questions, requests, or concerns regarding privacy, you can reach us at the email address above.
 
@@ -155,7 +155,7 @@ This privacy policy may be updated from time to time. For significant changes, w
 
 ### 9. Contact
 
-For questions: **[EMAIL]**
+For questions: **[destek.app3@gmail.com]**
 
 ---
 ---
@@ -164,7 +164,7 @@ For questions: **[EMAIL]**
 
 > ⚠️ *Hinweis: Die deutsche Übersetzung wurde maschinell erstellt und sollte vor der Veröffentlichung von einer deutschsprachigen Person geprüft werden.*
 
-**Zuletzt aktualisiert:** [DATUM]
+**Zuletzt aktualisiert:** [17.08.2026]
 
 Diese Datenschutzrichtlinie erläutert, wie die mobile Anwendung **Hanımeli** (die „App") mit Ihren personenbezogenen Daten umgeht. Durch die Nutzung der App stimmen Sie den in dieser Richtlinie beschriebenen Praktiken zu.
 
@@ -172,8 +172,8 @@ Diese Datenschutzrichtlinie erläutert, wie die mobile Anwendung **Hanımeli** (
 
 Die App wird von einem einzelnen Entwickler bereitgestellt:
 
-- **Name:** [VOR- UND NACHNAME]
-- **Kontakt:** [E-MAIL]
+- **Name:** [Mehmet Gelen]
+- **Kontakt:** [destek.app3@gmail.com]
 
 Bei Fragen, Anliegen oder Bedenken zum Datenschutz können Sie uns unter der oben genannten E-Mail-Adresse erreichen.
 
@@ -236,7 +236,7 @@ Diese Datenschutzrichtlinie kann von Zeit zu Zeit aktualisiert werden. Bei wesen
 
 ### 9. Kontakt
 
-Bei Fragen: **[E-MAIL]**
+Bei Fragen: **[destek.app3@gmail.com]**
 
 ---
 
