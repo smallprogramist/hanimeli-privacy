@@ -6,7 +6,7 @@ Contact: destek.app3@gmail.com
 
 ## 🇹🇷 TÜRKÇE
 
-**Son güncelleme:** 4 Kasım 2026
+**Son güncelleme:** 21 Aralık 2026
 
 Bu gizlilik politikası, **Hanımeli** mobil uygulamasının ("Uygulama") kişisel verilerinizi nasıl işlediğini açıklar. Uygulamayı kullanarak bu politikada açıklanan uygulamaları kabul etmiş olursunuz.
 
@@ -16,8 +16,6 @@ Uygulama, bireysel bir geliştirici tarafından sunulmaktadır:
 
 - **Ad:** Mehmet Gelen (Hanımeli)
 - **İletişim:** destek.app3@gmail.com
-
-Gizlilikle ilgili her türlü soru, talep veya endişeniz için yukarıdaki e-posta adresinden bize ulaşabilirsiniz.
 
 ### 2. Temel İlkemiz: Verileriniz Cihazınızda Kalır
 
@@ -43,7 +41,7 @@ Uygulama içindeki geri bildirim ekranından "Gönder" butonuna bastığınızda
 Bu gönderim yalnızca **siz butona bastığınızda** gerçekleşir; arka planda otomatik veri gönderimi yapılmaz. Geri bildirimler, uygulamayı iyileştirmek amacıyla bir Google hizmeti (Google Apps Script) üzerinden bize ulaşır.
 
 **b) Sesli Giriş Kullandığınızda**
-Alışveriş veya görev eklerken sesli giriş özelliğini kullanırsanız, sesiniz cihazınızın işletim sistemi (Apple veya Google) tarafından metne dönüştürülür. Bu işlem sırasında ses verisi, ilgili işletim sistemi sağlayıcısının sunucularında işlenebilir. Bu, cihazınızın standart konuşma tanıma hizmetidir ve ilgili sağlayıcının kendi gizlilik politikasına tabidir. Sesli girişi kullanmak tamamen isteğe bağlıdır.
+Alışveriş, görev veya kitap alıntısı eklerken sesli giriş özelliğini kullanırsanız, sesiniz cihazınızın işletim sistemi (Apple veya Google) tarafından metne dönüştürülür. Bu işlem sırasında ses verisi, ilgili işletim sistemi sağlayıcısının sunucularında işlenebilir. Bu, cihazınızın standart konuşma tanıma hizmetidir ve ilgili sağlayıcının kendi gizlilik politikasına tabidir. Sesli girişi kullanmak tamamen isteğe bağlıdır.
 
 **c) Uygulama Güncellemeleri**
 Uygulama, açılışında güncelleme olup olmadığını kontrol etmek için Expo (uygulama altyapı sağlayıcımız) sunucularına bağlanabilir. Bu sırada yalnızca teknik bilgiler (uygulama sürümü, platform, IP adresi gibi) iletilir; **kişisel içeriğiniz gönderilmez.**
@@ -60,13 +58,16 @@ Uygulama **konum, rehber/kişiler veya reklam kimliği (takip) izni istemez.**
 
 ### 5. Yedekleme
 
-Uygulama, verilerinizi bir yedek dosyası olarak dışa aktarmanıza olanak tanır. Bu tamamen **sizin kontrolünüzdedir** — otomatik bulut yedeklemesi yapılmaz. Oluşturduğunuz yedek dosyası, sağlık verileriniz dahil tüm bilgilerinizi **şifresiz (düz metin) olarak** içerir. Bu nedenle yedek dosyanızı güvenli bir yerde saklamanızı ve güvenmediğiniz kişilerle paylaşmamanızı öneririz.
+Uygulama, verilerinizi bir yedek dosyası olarak dışa aktarmanıza olanak tanır. Bu dışa aktarma tamamen **sizin kontrolünüzdedir.** Oluşturduğunuz yedek dosyası, sağlık verileriniz dahil tüm bilgilerinizi **şifresiz (düz metin) olarak** içerir. Bu nedenle yedek dosyanızı güvenli bir yerde saklamanızı ve güvenmediğiniz kişilerle paylaşmamanızı öneririz.
+
+**Android otomatik yedeklemesi:** Cihazınızda Android'in yedekleme özelliği açıksa, Android uygulama verilerini (sağlık verileri dahil) Google hesabınıza yedekleyebilir. Bu sayede yeni bir telefona geçtiğinizde verileriniz geri yüklenir. Bu yedekleme Google tarafından yönetilir ve **bize ulaşmaz.** Bunu Android Ayarlar > Google > Yedekleme bölümünden kapatabilirsiniz.
 
 ### 6. Verilerinizi Silme
 
 - Uygulama içindeki öğeleri (notlar, kayıtlar, listeler vb.) **tek tek silebilirsiniz.**
-- Tüm verilerinizi kalıcı olarak silmek için **uygulamayı cihazınızdan kaldırmanız** yeterlidir; bu, cihazınızda saklanan tüm uygulama verilerini siler.
-- Not: Daha önce bize gönderdiğiniz bir geri bildirimi uygulama içinden silmeniz, bize ulaşan kopyayı silmez. Böyle bir talebiniz için yukarıdaki e-posta adresinden bize ulaşabilirsiniz.
+- Tüm verilerinizi kalıcı olarak silmek için **uygulamayı cihazınızdan kaldırmanız** veya Android Ayarlar > Uygulamalar > Hanımeli > Depolama > **Verileri temizle** adımlarını izlemeniz yeterlidir.
+- Google hesabınızdaki Android yedeğini silmek için Google Drive > Yedeklemeler bölümünü kullanabilirsiniz.
+- **Geri bildirim verileri:** Geri bildirim formuyla bize gönderdiğiniz bilgilerin (ad, iletişim bilgisi, mesaj) silinmesini istemek için **destek.app3@gmail.com** adresine "Veri silme talebi" konulu bir e-posta gönderin. Talebiniz en geç **30 gün** içinde yerine getirilir.
 
 ### 7. Çocukların Gizliliği
 
@@ -85,7 +86,7 @@ Sorularınız için: **destek.app3@gmail.com**
 
 ## 🇬🇧 ENGLISH
 
-**Last updated:** November 4, 2026
+**Last updated:** December 21, 2026
 
 This privacy policy explains how the **Hanımeli** mobile application (the "App") handles your personal data. By using the App, you agree to the practices described in this policy.
 
@@ -122,7 +123,7 @@ When you press "Send" on the in-app feedback screen, the information you entered
 This transmission occurs only **when you press the button**; no automatic background data transmission takes place. Feedback reaches us via a Google service (Google Apps Script) for the purpose of improving the App.
 
 **b) When You Use Voice Input**
-If you use the voice input feature when adding shopping or task items, your voice is converted to text by your device's operating system (Apple or Google). During this process, the audio data may be processed on the servers of the relevant operating system provider. This is your device's standard speech recognition service and is subject to that provider's own privacy policy. Using voice input is entirely optional.
+If you use the voice input feature when adding shopping items, tasks or book quotes, your voice is converted to text by your device's operating system (Apple or Google). During this process, the audio data may be processed on the servers of the relevant operating system provider. This is your device's standard speech recognition service and is subject to that provider's own privacy policy. Using voice input is entirely optional.
 
 **c) App Updates**
 On launch, the App may connect to the servers of Expo (our app infrastructure provider) to check for updates. During this, only technical information (such as app version, platform, and IP address) is transmitted; **your personal content is not sent.**
@@ -139,13 +140,16 @@ The App does **not request location, contacts, or advertising identifier (tracki
 
 ### 5. Backup
 
-The App allows you to export your data as a backup file. This is entirely **under your control** — no automatic cloud backup is performed. The backup file you create contains all of your information, including your health data, in **unencrypted (plain text) form.** We therefore recommend that you store your backup file in a safe place and do not share it with people you do not trust.
+The App allows you to export your data as a backup file. This export is entirely **under your control.** The backup file you create contains all of your information, including your health data, in **unencrypted (plain text) form.** We therefore recommend that you store your backup file in a safe place and do not share it with people you do not trust.
+
+**Android automatic backup:** If Android's backup feature is turned on on your device, Android may back up the app's data (including health data) to your Google account, so that your data is restored when you move to a new phone. This backup is managed by Google and **does not reach us.** You can turn it off in Android Settings > Google > Backup.
 
 ### 6. Deleting Your Data
 
 - You can delete items within the App (notes, records, lists, etc.) **individually.**
-- To permanently delete all of your data, simply **uninstall the App** from your device; this deletes all app data stored on your device.
-- Note: Deleting a feedback message within the App does not delete the copy that has reached us. For such a request, you can contact us at the email address above.
+- To permanently delete all of your data, **uninstall the App** or go to Android Settings > Apps > Hanımeli > Storage > **Clear data**.
+- To delete the Android backup in your Google account, use Google Drive > Backups.
+- **Feedback data:** To request deletion of information you sent through the feedback form (name, contact details, message), email **destek.app3@gmail.com** with the subject "Data deletion request". Requests are completed within **30 days**.
 
 ### 7. Children's Privacy
 
@@ -164,9 +168,7 @@ For questions: **destek.app3@gmail.com**
 
 ## 🇩🇪 DEUTSCH
 
-> ⚠️ *Hinweis: Die deutsche Übersetzung wurde maschinell erstellt und sollte vor der Veröffentlichung von einer deutschsprachigen Person geprüft werden.*
-
-**Zuletzt aktualisiert:** 4. November 2026
+**Zuletzt aktualisiert:** 21. Dezember 2026
 
 Diese Datenschutzrichtlinie erläutert, wie die mobile Anwendung **Hanımeli** (die „App") mit Ihren personenbezogenen Daten umgeht. Durch die Nutzung der App stimmen Sie den in dieser Richtlinie beschriebenen Praktiken zu.
 
@@ -203,7 +205,7 @@ Wenn Sie im Feedback-Bildschirm der App auf „Senden" tippen, werden die von Ih
 Diese Übertragung erfolgt nur, **wenn Sie die Taste drücken**; es findet keine automatische Datenübertragung im Hintergrund statt. Das Feedback erreicht uns über einen Google-Dienst (Google Apps Script) zum Zweck der Verbesserung der App.
 
 **b) Wenn Sie die Spracheingabe verwenden**
-Wenn Sie beim Hinzufügen von Einkaufs- oder Aufgabeneinträgen die Spracheingabe verwenden, wird Ihre Stimme vom Betriebssystem Ihres Geräts (Apple oder Google) in Text umgewandelt. Während dieses Vorgangs können die Audiodaten auf den Servern des jeweiligen Betriebssystemanbieters verarbeitet werden. Dies ist der standardmäßige Spracherkennungsdienst Ihres Geräts und unterliegt der Datenschutzrichtlinie des jeweiligen Anbieters. Die Nutzung der Spracheingabe ist völlig freiwillig.
+Wenn Sie beim Hinzufügen von Einkaufseinträgen, Aufgaben oder Buchzitaten die Spracheingabe verwenden, wird Ihre Stimme vom Betriebssystem Ihres Geräts (Apple oder Google) in Text umgewandelt. Während dieses Vorgangs können die Audiodaten auf den Servern des jeweiligen Betriebssystemanbieters verarbeitet werden. Dies ist der standardmäßige Spracherkennungsdienst Ihres Geräts und unterliegt der Datenschutzrichtlinie des jeweiligen Anbieters. Die Nutzung der Spracheingabe ist völlig freiwillig.
 
 **c) App-Updates**
 Beim Start kann die App eine Verbindung zu den Servern von Expo (unserem App-Infrastrukturanbieter) herstellen, um nach Updates zu suchen. Dabei werden nur technische Informationen (wie App-Version, Plattform und IP-Adresse) übertragen; **Ihre persönlichen Inhalte werden nicht gesendet.**
@@ -220,13 +222,16 @@ Die App fordert **keine Berechtigungen für Standort, Kontakte oder Werbekennung
 
 ### 5. Sicherung (Backup)
 
-Die App ermöglicht es Ihnen, Ihre Daten als Sicherungsdatei zu exportieren. Dies liegt vollständig in **Ihrer Kontrolle** — es erfolgt keine automatische Cloud-Sicherung. Die von Ihnen erstellte Sicherungsdatei enthält alle Ihre Informationen, einschließlich Ihrer Gesundheitsdaten, in **unverschlüsselter Form (Klartext).** Wir empfehlen Ihnen daher, Ihre Sicherungsdatei an einem sicheren Ort aufzubewahren und sie nicht mit Personen zu teilen, denen Sie nicht vertrauen.
+Die App ermöglicht es Ihnen, Ihre Daten als Sicherungsdatei zu exportieren. Dieser Export liegt vollständig in **Ihrer Kontrolle.** Die von Ihnen erstellte Sicherungsdatei enthält alle Ihre Informationen, einschließlich Ihrer Gesundheitsdaten, in **unverschlüsselter Form (Klartext).** Wir empfehlen Ihnen daher, Ihre Sicherungsdatei an einem sicheren Ort aufzubewahren und sie nicht mit Personen zu teilen, denen Sie nicht vertrauen.
+
+**Automatische Android-Sicherung:** Wenn die Sicherungsfunktion von Android auf Ihrem Gerät aktiviert ist, kann Android die App-Daten (einschließlich Gesundheitsdaten) in Ihrem Google-Konto sichern, damit Ihre Daten beim Wechsel auf ein neues Telefon wiederhergestellt werden. Diese Sicherung wird von Google verwaltet und **erreicht uns nicht.** Sie können sie unter Android-Einstellungen > Google > Sicherung deaktivieren.
 
 ### 6. Löschen Ihrer Daten
 
 - Sie können Elemente innerhalb der App (Notizen, Aufzeichnungen, Listen usw.) **einzeln löschen.**
-- Um alle Ihre Daten dauerhaft zu löschen, **deinstallieren Sie einfach die App** von Ihrem Gerät; dadurch werden alle auf Ihrem Gerät gespeicherten App-Daten gelöscht.
-- Hinweis: Das Löschen einer Feedback-Nachricht innerhalb der App löscht nicht die Kopie, die uns erreicht hat. Für ein solches Anliegen können Sie uns unter der oben genannten E-Mail-Adresse kontaktieren.
+- Um alle Ihre Daten dauerhaft zu löschen, **deinstallieren Sie die App** oder öffnen Sie Android-Einstellungen > Apps > Hanımeli > Speicher > **Daten löschen**.
+- Um die Android-Sicherung in Ihrem Google-Konto zu löschen, verwenden Sie Google Drive > Sicherungen.
+- **Feedback-Daten:** Um die Löschung der über das Feedback-Formular gesendeten Informationen (Name, Kontaktdaten, Nachricht) zu beantragen, senden Sie eine E-Mail an **destek.app3@gmail.com** mit dem Betreff „Antrag auf Datenlöschung". Anträge werden innerhalb von **30 Tagen** bearbeitet.
 
 ### 7. Datenschutz für Kinder
 
@@ -242,4 +247,4 @@ Bei Fragen: **destek.app3@gmail.com**
 
 ---
 
-*Bu belge yasal bir metin taslağıdır ve profesyonel hukuki danışmanlık yerine geçmez. Yayınlamadan önce, özellikle KVKK (Türkiye) ve GDPR (AB) uyumu açısından bir hukuk uzmanına danışmanız önerilir. / This document is a draft legal text and does not replace professional legal advice. / Dieses Dokument ist ein Entwurf und ersetzt keine professionelle Rechtsberatung.*
+*Bu belge yasal bir metin taslağıdır ve profesyonel hukuki danışmanlık yerine geçmez. Yayınlamadan önce, özellikle KVKK (Türkiye) ve GDPR (AB) uyumu açısından bir hukuk 
