@@ -1,5 +1,7 @@
 Hanımeli — Gizlilik Politikası / Privacy Policy / Datenschutzrichtlinie
+
 Published by Mehmet Gelen, individual developer of the Hanımeli app. Contact: destek.app3@gmail.com
+
 🇹🇷 TÜRKÇE
 
 Son güncelleme: 22 Aralık 2026
@@ -24,7 +26,9 @@ Verilerinizi satmıyoruz, kiralamıyoruz veya reklam amacıyla paylaşmıyoruz. 
 
 Kişisel içeriğiniz cihazınızda kalsa da, aşağıdaki üç durumda sınırlı bir internet bağlantısı kullanılır. Bunları açıkça belirtmek isteriz:
 
-a) Geri Bildirim Gönderdiğinizde Uygulama içindeki geri bildirim ekranından "Gönder" butonuna bastığınızda, yazdığınız bilgiler bize ulaşması için internet üzerinden iletilir. Gönderilen bilgiler şunlardır:
+a) Geri Bildirim Gönderdiğinizde
+
+Uygulama içindeki geri bildirim ekranından "Gönder" butonuna bastığınızda, yazdığınız bilgiler bize ulaşması için internet üzerinden iletilir. Gönderilen bilgiler şunlardır:
 
 Seçtiğiniz kategori (Öneri, Hata, Soru, Genel)
 Verdiğiniz puan (0–5 yıldız)
@@ -35,9 +39,13 @@ Adınız (isteğe bağlı; yalnızca geri bildirim ekranındaki ad alanına yaza
 
 Bu gönderim yalnızca siz butona bastığınızda gerçekleşir; arka planda otomatik veri gönderimi yapılmaz. Geri bildirimler, uygulamayı iyileştirmek amacıyla bir Google hizmeti (Google Apps Script) üzerinden bize ulaşır.
 
-b) Sesli Giriş Kullandığınızda Alışveriş, görev veya kitap alıntısı eklerken sesli giriş özelliğini kullanırsanız, sesiniz cihazınızın işletim sistemi (Apple veya Google) tarafından metne dönüştürülür. Bu işlem sırasında ses verisi, ilgili işletim sistemi sağlayıcısının sunucularında işlenebilir. Bu, cihazınızın standart konuşma tanıma hizmetidir ve ilgili sağlayıcının kendi gizlilik politikasına tabidir. Sesli girişi kullanmak tamamen isteğe bağlıdır.
+b) Sesli Giriş Kullandığınızda
 
-c) Uygulama Güncellemeleri Uygulama, açılışında güncelleme olup olmadığını kontrol etmek için Expo (uygulama altyapı sağlayıcımız) sunucularına bağlanabilir. Bu sırada yalnızca teknik bilgiler (uygulama sürümü, platform, IP adresi gibi) iletilir; kişisel içeriğiniz gönderilmez.
+Alışveriş, görev veya kitap alıntısı eklerken sesli giriş özelliğini kullanırsanız, sesiniz cihazınızın işletim sistemi (Apple veya Google) tarafından metne dönüştürülür. Bu işlem sırasında ses verisi, ilgili işletim sistemi sağlayıcısının sunucularında işlenebilir. Bu, cihazınızın standart konuşma tanıma hizmetidir ve ilgili sağlayıcının kendi gizlilik politikasına tabidir. Sesli girişi kullanmak tamamen isteğe bağlıdır.
+
+c) Uygulama Güncellemeleri
+
+Uygulama, açılışında güncelleme olup olmadığını kontrol etmek için Expo (uygulama altyapı sağlayıcımız) sunucularına bağlanabilir. Bu sırada yalnızca teknik bilgiler (uygulama sürümü, platform, IP adresi gibi) iletilir; kişisel içeriğiniz gönderilmez.
 
 4. Uygulama İzinleri
 
@@ -99,7 +107,9 @@ We do not sell, rent, or share your data for advertising purposes. The App conta
 
 Although your personal content stays on your device, a limited internet connection is used in the following three cases. We want to state these clearly:
 
-a) When You Send Feedback When you press "Send" on the in-app feedback screen, the information you entered is transmitted over the internet so that it reaches us. The information sent is:
+a) When You Send Feedback
+
+When you press "Send" on the in-app feedback screen, the information you entered is transmitted over the internet so that it reaches us. The information sent is:
 
 The category you selected (Suggestion, Bug, Question, General)
 The rating you gave (0–5 stars)
@@ -110,9 +120,13 @@ Optionally, the contact information you entered (email/phone)
 
 This transmission occurs only when you press the button; no automatic background data transmission takes place. Feedback reaches us via a Google service (Google Apps Script) for the purpose of improving the App.
 
-b) When You Use Voice Input If you use the voice input feature when adding shopping items, tasks or book quotes, your voice is converted to text by your device's operating system (Apple or Google). During this process, the audio data may be processed on the servers of the relevant operating system provider. This is your device's standard speech recognition service and is subject to that provider's own privacy policy. Using voice input is entirely optional.
+b) When You Use Voice Input
 
-c) App Updates On launch, the App may connect to the servers of Expo (our app infrastructure provider) to check for updates. During this, only technical information (such as app version, platform, and IP address) is transmitted; your personal content is not sent.
+If you use the voice input feature when adding shopping items, tasks or book quotes, your voice is converted to text by your device's operating system (Apple or Google). During this process, the audio data may be processed on the servers of the relevant operating system provider. This is your device's standard speech recognition service and is subject to that provider's own privacy policy. Using voice input is entirely optional.
+
+c) App Updates
+
+On launch, the App may connect to the servers of Expo (our app infrastructure provider) to check for updates. During this, only technical information (such as app version, platform, and IP address) is transmitted; your personal content is not sent.
 
 4. App Permissions
 
@@ -174,7 +188,9 @@ Wir verkaufen, vermieten oder teilen Ihre Daten nicht zu Werbezwecken. Die App e
 
 Obwohl Ihre persönlichen Inhalte auf Ihrem Gerät verbleiben, wird in den folgenden drei Fällen eine begrenzte Internetverbindung verwendet. Wir möchten diese ausdrücklich benennen:
 
-a) Wenn Sie Feedback senden Wenn Sie im Feedback-Bildschirm der App auf „Senden" tippen, werden die von Ihnen eingegebenen Informationen über das Internet übertragen, damit sie uns erreichen. Übermittelt werden:
+a) Wenn Sie Feedback senden
+
+Wenn Sie im Feedback-Bildschirm der App auf „Senden" tippen, werden die von Ihnen eingegebenen Informationen über das Internet übertragen, damit sie uns erreichen. Übermittelt werden:
 
 Die von Ihnen gewählte Kategorie (Vorschlag, Fehler, Frage, Allgemein)
 Die von Ihnen vergebene Bewertung (0–5 Sterne)
@@ -185,9 +201,13 @@ Optional die von Ihnen eingegebenen Kontaktdaten (E-Mail/Telefon)
 
 Diese Übertragung erfolgt nur, wenn Sie die Taste drücken; es findet keine automatische Datenübertragung im Hintergrund statt. Das Feedback erreicht uns über einen Google-Dienst (Google Apps Script) zum Zweck der Verbesserung der App.
 
-b) Wenn Sie die Spracheingabe verwenden Wenn Sie beim Hinzufügen von Einkaufseinträgen, Aufgaben oder Buchzitaten die Spracheingabe verwenden, wird Ihre Stimme vom Betriebssystem Ihres Geräts (Apple oder Google) in Text umgewandelt. Während dieses Vorgangs können die Audiodaten auf den Servern des jeweiligen Betriebssystemanbieters verarbeitet werden. Dies ist der standardmäßige Spracherkennungsdienst Ihres Geräts und unterliegt der Datenschutzrichtlinie des jeweiligen Anbieters. Die Nutzung der Spracheingabe ist völlig freiwillig.
+b) Wenn Sie die Spracheingabe verwenden
 
-c) App-Updates Beim Start kann die App eine Verbindung zu den Servern von Expo (unserem App-Infrastrukturanbieter) herstellen, um nach Updates zu suchen. Dabei werden nur technische Informationen (wie App-Version, Plattform und IP-Adresse) übertragen; Ihre persönlichen Inhalte werden nicht gesendet.
+Wenn Sie beim Hinzufügen von Einkaufseinträgen, Aufgaben oder Buchzitaten die Spracheingabe verwenden, wird Ihre Stimme vom Betriebssystem Ihres Geräts (Apple oder Google) in Text umgewandelt. Während dieses Vorgangs können die Audiodaten auf den Servern des jeweiligen Betriebssystemanbieters verarbeitet werden. Dies ist der standardmäßige Spracherkennungsdienst Ihres Geräts und unterliegt der Datenschutzrichtlinie des jeweiligen Anbieters. Die Nutzung der Spracheingabe ist völlig freiwillig.
+
+c) App-Updates
+
+Beim Start kann die App eine Verbindung zu den Servern von Expo (unserem App-Infrastrukturanbieter) herstellen, um nach Updates zu suchen. Dabei werden nur technische Informationen (wie App-Version, Plattform und IP-Adresse) übertragen; Ihre persönlichen Inhalte werden nicht gesendet.
 
 4. App-Berechtigungen
 
@@ -221,5 +241,3 @@ Diese Datenschutzrichtlinie kann von Zeit zu Zeit aktualisiert werden. Bei wesen
 9. Kontakt
 
 Bei Fragen: destek.app3@gmail.com
-
-*Bu belge yasal bir metin taslağıdır ve profesyonel hukuki danışmanlık yerine geçmez. Yayınlamadan önce, özellikle KVKK (Türkiye) ve GDPR (AB) uyumu açısından bir hukuk
